@@ -1,5 +1,7 @@
 # Russian forklift market forecast (SILANT case)
 
+[![CI](https://github.com/nastkalugi3/forklift-market-forecast/actions/workflows/ci.yml/badge.svg)](https://github.com/nastkalugi3/forklift-market-forecast/actions/workflows/ci.yml)
+
 [Русская версия](README.ru.md)
 
 Quarterly forecast of the Russian forklift market for a factory (SILANT, Chelyabinsk), split into combustion (ICE) and electric trucks. It is a training case from the Netology "Data Scientist: from zero to middle" program. The code, the notebooks and the numbers are mine; the market data come from the case.
@@ -94,6 +96,7 @@ python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt            # exact versions: requirements-lock.txt
 python -m pytest -q tests                  # 14 tests, a few seconds
 python update.py                           # recompute all six notebooks, about 2 minutes
+python tests/check_reproduction.py         # compare the tables with the committed ones
 python update.py --xlsx new_file.xlsx      # add a new quarter (new column to the right)
 ```
 

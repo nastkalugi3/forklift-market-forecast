@@ -1,5 +1,7 @@
 # Прогноз рынка вилочных погрузчиков РФ (кейс СИЛАНТ)
 
+[![CI](https://github.com/nastkalugi3/forklift-market-forecast/actions/workflows/ci.yml/badge.svg)](https://github.com/nastkalugi3/forklift-market-forecast/actions/workflows/ci.yml)
+
 [English version](README.md)
 
 Квартальный прогноз рынка вилочных погрузчиков в России для завода (СИЛАНТ, Челябинск) с разбивкой на ДВС и электро. Это учебный кейс программы Нетологии «Data Scientist: с нуля до middle». Код, ноутбуки и расчёты мои, данные рынка взяты из кейса.
@@ -94,6 +96,7 @@ python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt            # точные версии: requirements-lock.txt
 python -m pytest -q tests                  # 14 тестов, несколько секунд
 python update.py                           # пересчёт шести ноутбуков, около 2 минут
+python tests/check_reproduction.py         # сверить таблицы с сохранёнными в git
 python update.py --xlsx new_file.xlsx      # новый квартал (новый столбец справа)
 ```
 
