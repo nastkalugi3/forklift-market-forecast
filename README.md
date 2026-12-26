@@ -1,5 +1,7 @@
 # Russian forklift market forecast (SILANT case)
 
+![What market to plan for?](docs/cover.png)
+
 [![CI](https://github.com/nastkalugi3/forklift-market-forecast/actions/workflows/ci.yml/badge.svg)](https://github.com/nastkalugi3/forklift-market-forecast/actions/workflows/ci.yml)
 
 [Русская версия](README.ru.md)
