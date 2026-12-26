@@ -1,5 +1,7 @@
 # Прогноз рынка вилочных погрузчиков РФ (кейс СИЛАНТ)
 
+![Какой рынок закладывать в план?](docs/cover.ru.png)
+
 [![CI](https://github.com/nastkalugi3/forklift-market-forecast/actions/workflows/ci.yml/badge.svg)](https://github.com/nastkalugi3/forklift-market-forecast/actions/workflows/ci.yml)
 
 [English version](README.md)
